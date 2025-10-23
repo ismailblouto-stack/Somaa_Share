@@ -1,0 +1,5 @@
+{
+  "name": "SomaaShare Video Platform",
+  "description": "A professional video platform to upload and share MP4 videos with friends. Users can register with a Gmail account, upload videos of any size, and share them via direct links or on social media. The platform supports English, Arabic, French, and Russian.",
+  "requestFramePermissions": []
+}
